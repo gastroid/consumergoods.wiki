@@ -5,12 +5,14 @@
 
 A new type of Tile Blocker, Resource Tiles, would allow for the construction of Factories in adjacent tiles. These Factories would produce Consumer Goods at the cost of Minerals based on upgrade level corresponding to Living Standards. Consumer Goods would be similar to Strategic Resources, but utilized only by certain ethos and not provide an empire-wide bonus. The availability, or lack thereof, of a Consumer Good consumed by pops of an associated ethos would influence their Happiness, the attractiveness of Factions and associated factors such as rebellion risk. Consumer Goods would be tradeable to other empires, either through deals or subterfuge, and would have similar influences upon their pops.
 
+
 **Abstract**
 
 At the present, trade in Stellaris is limited to only a few scenarios. Players have the ability to directly trade minerals and energy with other empires, as well as 'trade' treaties for access or information rights. There are only niche uses for this trade system, and often times the only extra-species trade the player will regularly utilize is that with enclaves using their pre-set options. 
 
 The upcoming Consumer Goods feature to Stellaris - as to be included in its next expansion/update - gives rise an opportunity to explore in-depth the diplomatic and economic impact of trade with other empires through new gameplay mechanics described in the following sections.
 	
+
 **Primary Gameplay Concept: Consumer Goods as Tangible Resources**
 
 In the upcoming Banks update for Stellaris, Consumer Goods will be introduced as a Mineral tax of sorts. That is, different Living Standards settings for pops will determine how many resources they consume as a malus on the player's net production, associated directly with the Happiness of the pop. The higher the pop's Living Standards, the higher their Happiness will be, but also the more Minerals they will consume. As it stands, this feature looks only to be a modifier projected on to pops and to Mineral production, and has no tangible form outside of interactions with other mechanics, such as slavery and Factions. 
@@ -20,7 +22,8 @@ It is proposed that Consumer Goods become resources much like Strategic Resource
 Additionally, Consumer Goods would only target pops of a specific ethos or Faction, meaning that a wide array of Consumer Good resource types would need to be produced for Neapolitan empires, or large amounts of a few Consumer Goods for empires with pops of similar ethos. 
 		
 The gameplay ramifications of this, such as how these goods could be produced, how they would impact ethos shifts in pops and how the system benefits the concept of trade will be further discussed in this document.
-		
+	
+	
 **Production of Consumer Goods:  Resource Tile Blockers and Factories**
 
 Almost all Tile Blockers at the present have one purpose: To slow players’ development of planets, requiring the proper Technology and a small amount of Energy/Minerals to remove. Simply put, they exist only to be removed, with only a few Tile Blocker types impacting gameplay further (mostly through random events). 
@@ -38,7 +41,8 @@ Along with the required adjacency to the Resource Tile, the Goods Factory produc
 Pops with Utopian Living Standards would desire Perfect Quality Consumer Goods, with pops of lower Living Standards accepting lower quality goods. If a pop with low Living Standards consumed a Consumer Good of a quality higher than their tier, they would receive no additional Happiness benefits. A pop with high Living Standards consuming a lower tier Consumer Good would receive a Happiness malus. 
 
 If the player so desired, they would have the option to remove the Resource Tile for an immediate influx of Energy/Minerals and Consumer Goods of varying quality. However, each month the empire-wide stockpile of the good would tick down, requiring new Resource Tiles to be located. This would be advantageous for players looking to conquer wide swaths of space in total war fashion, consuming and exploiting resources for a rich population back home leaving Resource Tile-barren worlds in their wake without needing to pay the monthly Mineral upkeep for permanent factories.
-		
+	
+	
 **Consumer Goods, Ethos Attractiveness and Rebellion**
 
 It is known that pops in the Banks update will not have likelihood to change ethos as before, but rather, Factions and ethos will be tied together in attracting pops to their cause. Consumer Goods would be able to tie into this concept, with the availability of the Consumer Good associated with the Faction for that ethos directly impacting its Attractiveness. 
@@ -52,7 +56,8 @@ To maintain a Neapolitan empire of non-fanatic or non-likeminded pops, a variety
 The lack of availability of the Consumer Good that pops of that ethos desire could be disastrous. Happiness would decrease for those pops, potentially causing them to go on strike, sparking riots that damage buildings or starting independence movements. Likewise, too much of a Consumer Good reviled by pops could cause a similar effect, meaning that keeping stockpiles of empty coffers of any Consumer Good could endanger the player's empire just as much as a surplus. 
 
 Aside from other gameplay mechanics to modify ethos attractiveness to balance out pop Factions, another means of maintaining stability would be to trade away unwanted or unneeded Consumer Goods to other empires. After all, if for instance a player with a Materialist empire discovers a means to produce “Psychedelic Chemicals”, they should be able to exploit that fact for profit.
-		
+	
+	
 **Trading Consumer Goods: Freighter Ships**
 
 One of the primary goals of this proposal to expand the Consumer Goods system is to tie it directly into pre-existing and new Trade mechanics. Fundamentally, trading Consumer Goods could work very similarly to how Strategic Resources, Minerals and Energy are traded between empires at the present, but new mechanics can also supersede the existing system and connect it to the greater game, rather than just the Diplomacy Window.
@@ -65,6 +70,7 @@ Depending on how far apart the empires are in the galaxy, a multi-month journey 
 		
 The adoption of such a system would be useful in expanding the current trade system, giving tangible context to trades not just for Consumer Goods, but Strategic Resources and other resources as well. Making physical such transactions would also allow for other gameplay expansions, such as PIRACY.
 
+
 **Piracy: The Downside to Trade**
 
 If implemented, tiny Freighter ships would scurry across the galaxy between willing empires, transporting and dropping off negotiated goods with no way to defend themselves as civilian ships. Such a system lends itself well to Piracy: The ability for players to destroy Freighters and steal their cargo. 
@@ -75,6 +81,7 @@ Naturally, the existing Pirate faction would prioritize destroying Freighters ac
 
 Empires hostile to either or both parties in a trade deal would also target Freighters associate that deal. As a result, if a trade route intersects or travels near a hostile empire, policing may be required on planets along the route. Freighters would attempt to pathfind through neutral space or through open borders of allied or neutral empires, but may at times find themselves in dangerous areas needing protection. 
 			
+
 **Subterfuge: Trade Power**
 
 As previously outlined, the availability of Consumer Goods would have an impact on the attractiveness of Factions and the Happiness of pops belonging to them. The same effect would impact pops from other empires as well, opening up the gateway for trade espionage. Consensual two-party deals have the power to positively impact trade partners, but non-consensual deals unknown to the recipient empire may be used evil.
@@ -91,17 +98,20 @@ This system would provide a basis for economic warfare between empires, giving t
 
 Powerful economic empires could broker lucrative trade deals (or shadow plays through the Black Market) and over time cause pops in other empires to rely on them, creating stability through economic means (or devastation for other empires if war broke out and Consumer Goods ran out). 
 		
+
 **ADDENDUM Additional Thoughts 1: Embargos and Blockades**
 
 An embargo victory condition of war would disallow the losing empire from making trade deals for a specified amount of time while still allowing them to make Black Market deals. 
 		
 Blockades around a planet would automatically intercept any Freighters from empires the blockader is at war with, absorbing the contents of their payload and not allowing the shipment to complete. Additionally, the return Freighter that normally would have spawned over the planet being blockaded would fail to spawn. Blockades, in turn, would count for far less war score, balancing out the potential economic benefits of holding them.
 		
+
 **ADDENDUM Additional Thoughts 2: Varied Resource Tiles for Ethos**
 
 Due to the variety of planet types in the game, Resource Tiles fitting to the different planet types must be available to all ethos. Admittedly, it’s a difficult gameplay challenge to not have redundancy in Resource Tiles or Goods Factory types, but no doubt a good balance could be struck.
 
 For instance, an ethos could be tied to a single Goods Factory building, which itself could be tied to multiple Resource Tiles. Going further into the example, the Materialist ethos would be associated with the “Glassware Factory” producing “Lab Equipment”. The “Glassware Factory” would be able to be built adjacent to “Crystal Glaciers” on Arctic worlds, “Glassed Deserts” on Desert worlds, etc. Different flavor of tiles, same outcome. 
+
 
 **ADDENDUM Additional Thoughts 3: A Foundation-Inspired End Game Crisis**
 
